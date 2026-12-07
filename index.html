@@ -113,6 +113,11 @@ input[type=email],input[type=password]{width:100%;padding:11px 12px;border:1px s
 body.locked .tabs,body.locked section{display:none!important}
 .sf-tanya{display:block;margin-top:8px;font-size:12px;color:var(--mu);text-align:center;text-decoration:underline}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e8581c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Katalogku">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <div class="wrap">
@@ -206,6 +211,7 @@ body.locked .tabs,body.locked section{display:none!important}
 <div id="toast" hidden></div>
 
 <script>(async()=>{
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 // ===== PENGATURAN SUPABASE: isi dua nilai ini setelah membuat proyek =====
 const SB_URL='https://viluouluvwyzqozvxatj.supabase.co';
 const SB_KEY='sb_publishable_Y6ss64qzZQc3KBn3xQjhoQ_QzGnsy_v';
